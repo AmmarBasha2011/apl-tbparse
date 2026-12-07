@@ -1,0 +1,20 @@
+{
+  "name": "tbparse",
+  "package": "tbparse",
+  "version": "1.0.0",
+  "title": "مكتبة tbparse — مكتبة tbparse للغة APL للغة APL",
+  "description": "مكتبة tbparse للغة APL. كلمات عربية للغة APL تلف حزمة tbparse.",
+  "entry": "tbparse_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tbparse"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tbparse"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tbparse"
+}
