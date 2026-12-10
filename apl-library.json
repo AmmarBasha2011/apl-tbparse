@@ -3,7 +3,7 @@
  "package": "tbparse",
  "version": "1.0.0",
  "title": "مكتبة tbparse للغة APL",
- "description": "مكتبة tbparse للغة APL. كلمات عربية للغة APL تلف حزمة tbparse.",
+ "description": "قراءة سجلات TensorBoard في DataFrames بأسماء عربية: المقاييس والرسوم.",
  "entry": "tbparse_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
